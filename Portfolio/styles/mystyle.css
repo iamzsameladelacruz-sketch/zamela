@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #121F28;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    font-family: verdana;
+    font-size: 10px;
+    padding-bottom: 30px;
+    padding-top: 25px;
+    padding-right: 70px;
+    padding-left: 70px;
+    color: white;
+}
+ul{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    column-gap: 15px;
+    
+}
+ul li{
+    list-style: none;
+}
+ul li a{
+    text-decoration: none;
+    color: white;
+
+    transition-property: all;
+    transition-duration: 500ms;
+    transition-timing-function: ease;
+}
+
+ul li a:hover{
+    transform: rotate(200deg);
+    color: gold;
+    
+}   
+
+.advertisement{
+    display: flex;
+    flex-direction: row;
+    color: white;
+    font-family: verdana;
+    padding-bottom: 50px;
+    justify-content: space-between;
+    overflow: hidden;
+}
+.advertisement span{
+    color: #FF715B;
+}
+.intro{
+    margin-top: 70px;
+}
+.hello{
+    margin-left: 70px;
+}
+.frontend{
+    margin-left: 70px;
+}
+.buttons{
+    margin-left: 70px;
+    margin-top: 30px;
+
+    display: grid;
+    column-gap: 10px;
+    grid-template-columns: 200px 200px;
+    
+}
+.intro button{
+    padding: 10px;
+    color: white;
+    
+}
+.project{
+    background-color: #FF715B;
+    border: 1px solid #FF715B;
+    border: none;
+
+    transition-property: all;
+    transition-duration: 500ms;
+    transition-timing-function: ease;
+}
+.project:hover{
+    background-color: transparent;
+    
+}
+
+.resume{
+    background-color: transparent;
+    border: 1px solid #FF715B;
+
+    transition-property: all;
+    transition-duration: 500ms;
+    transition-timing-function: ease;
+}
+.resume:hover{
+    background-color: #FF715B;
+}
+
+.skills{
+    background-color: #16232C;
+    display: flex;
+    flex-wrap: wrap;
+    height: 50px;
+    justify-content: space-between;
+    padding-left: 100px;
+    padding-right: 100px; 
+}
+.skills button{
+    background-color: transparent;
+    height: 100%;
+    color: white;
+    border: none;
+    padding: 20px;
+}
+
+.informations{
+    color: white;
+    padding: 70px;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.about{
+    
+    
+}
+.about h1{
+    
+}
+.about p{
+    font-size: 12px;
+    
+}
+.development{
+    display: grid;
+    grid-template-columns: auto;
+    row-gap: 10px;
+}
+
+.dev{
+    display: grid;
+    grid-template-columns: 35px auto;
+    align-items: center;
+}
+
+.dev svg{
+    height: 30px;
+    width: 30px;
+}
+
+.title{
+    margin-bottom: 30px;
+}
+
+.achievement{
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: auto auto auto  ;
+}
+.box{
+    
+}
+.box p{
+    font-size: 10px;
+    
+}
+.pic{
+    margin-right: 70px;
+    margin-top: 20px;
+}
